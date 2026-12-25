@@ -1,0 +1,22 @@
+{
+    "gjsite": [
+        {
+            "name": "snapdrop",
+            "link": "https://snapdrop.net/"
+        },
+        {
+            "name": "WaytoAGI",
+            "link": "https://www.waytoagi.com/"
+        }
+    ],
+    "cysite": [
+        {
+            "name": "腾讯文档",
+            "link": "https://docs.qq.com/desktop/"
+        },
+        {
+            "name": "知乎",
+            "link": "https://www.zhihu.com/hot"
+        }
+    ]
+}
